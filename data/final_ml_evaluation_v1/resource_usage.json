@@ -1,0 +1,18 @@
+{
+  "cpu_only": true,
+  "torch_cpu_threads": 2,
+  "synthetic_validation_test_image_extraction_count": 30,
+  "synthetic_validation_test_embedding_seconds": 0.33368329999939306,
+  "peak_process_rss_sampled_bytes": 470405120,
+  "evaluation_wall_seconds_before_finalization": 3.4721298000004026,
+  "cached_model_used": true,
+  "model_downloaded": false,
+  "package_changes": false,
+  "existing_20k_experiment_rerun": false,
+  "existing_20k_experiment_reused": true,
+  "new_output_budget_bytes": 524288000,
+  "existing_abo_v1_bytes_before_finalization": 1201676,
+  "new_output_bytes_including_runner": 1029639,
+  "new_output_limit_check": true,
+  "available_disk_bytes_at_final_verification": 114733060096
+}

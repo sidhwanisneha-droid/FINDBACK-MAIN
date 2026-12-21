@@ -1,0 +1,63 @@
+{
+  "actual_genuine_photographs": 0,
+  "actual_registered_objects": 0,
+  "dataset_kind": "consented_genuine_camera_photographs_only",
+  "dataset_version": "findback-real-world-v1",
+  "evaluation_ready": false,
+  "fabricated_identity_labels": 0,
+  "notes": "Slot rows are planning targets, not objects or identity labels. No genuine images or reports are included.",
+  "required_views": [
+    "BACK",
+    "DISTINGUISHING_DETAIL",
+    "FRONT",
+    "SIDE"
+  ],
+  "research_approval_status": "NOT_APPROVED_FOR_EVALUATION",
+  "schema_version": "findback-ground-truth-v1",
+  "storage": {
+    "estimated_initial_bytes": 131072,
+    "maximum_bytes": 104857600,
+    "preflight_available_bytes": 97652609024,
+    "preflight_path": "data/ground_truth (local workspace root)"
+  },
+  "target_categories": [
+    {
+      "category": "Backpack",
+      "object_slots": 4
+    },
+    {
+      "category": "Bottle",
+      "object_slots": 4
+    },
+    {
+      "category": "Wallet",
+      "object_slots": 4
+    },
+    {
+      "category": "Laptop",
+      "object_slots": 4
+    },
+    {
+      "category": "Book",
+      "object_slots": 4
+    },
+    {
+      "category": "Handbag",
+      "object_slots": 4
+    },
+    {
+      "category": "Headphones",
+      "object_slots": 3
+    },
+    {
+      "category": "Keys",
+      "object_slots": 3
+    }
+  ],
+  "target_photographs_per_object": {
+    "maximum": 6,
+    "minimum": 4
+  },
+  "target_physical_objects": 30,
+  "workspace_state_at_initialization": "EMPTY"
+}

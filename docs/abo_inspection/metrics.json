@@ -1,0 +1,25 @@
+{
+  "status": "BLOCKED_BEFORE_CONSTRUCTION",
+  "benchmark": "abo_scaled_v1",
+  "url_validation": {
+    "requested_sample_size": 100,
+    "http_urls_probed": 1,
+    "http_responses_received": 0,
+    "http_accessible_count": null,
+    "http_accessibility_rate": null,
+    "error": "System.Net.Http.HttpRequestException: No such host is known. (amazon-berkeley-objects.s3.amazonaws.com:443)",
+    "browser_evidence": "One mapped small-image URL opened in the browser in the previous recovery investigation; access is inconsistent across environments."
+  },
+  "construction": {
+    "workspace_created": false,
+    "identity_count": null,
+    "image_count": null,
+    "workspace_bytes": null
+  },
+  "evaluation": {
+    "status": "NOT_RUN",
+    "metrics": null,
+    "reason": "URL validation was not reliable enough to construct the benchmark safely."
+  },
+  "existing_abo_v1_modified": false
+}

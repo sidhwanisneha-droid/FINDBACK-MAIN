@@ -1,0 +1,11 @@
+collection_slot_id,suggested_category,collection_status,physical_object_id,permission_confirmed,identity_verified,privacy_review_passed,quality_review_passed
+slot-01,Water bottle,NOT_COLLECTED,,,,,
+slot-02,Bag,NOT_COLLECTED,,,,,
+slot-03,Earphones,NOT_COLLECTED,,,,,
+slot-04,Notebook,NOT_COLLECTED,,,,,
+slot-05,Charger,NOT_COLLECTED,,,,,
+slot-06,Keys,NOT_COLLECTED,,,,,
+slot-07,ID-card holder,NOT_COLLECTED,,,,,
+slot-08,Book,NOT_COLLECTED,,,,,
+slot-09,Stationery item,NOT_COLLECTED,,,,,
+slot-10,Other everyday campus object,NOT_COLLECTED,,,,,

@@ -1,0 +1,13 @@
+﻿method,actual_class,predicted_class,count
+image,negative,negative,350
+image,negative,positive,30
+image,positive,negative,12
+image,positive,positive,8
+text,negative,negative,380
+text,negative,positive,0
+text,positive,negative,20
+text,positive,positive,0
+hybrid,negative,negative,375
+hybrid,negative,positive,5
+hybrid,positive,negative,17
+hybrid,positive,positive,3

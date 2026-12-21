@@ -1,0 +1,70 @@
+# Environment & Secrets (retain only the safe template)
+.env
+.env.*
+!.env.example
+*.env.local
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Uploaded media (keep folder, ignore files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local runtime state, logs, and preserved pre-change backup
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.log
+source-backup-before-matching/
+train-00000.parquet
+**/train-00000.parquet
+_manifest.jsonl
+**/_manifest.jsonl
+
+# Large reproducible embedding/index outputs (keep their metadata and reports)
+data/experiments/**/embedding_vectors.f32
+data/experiments/**/index.faiss

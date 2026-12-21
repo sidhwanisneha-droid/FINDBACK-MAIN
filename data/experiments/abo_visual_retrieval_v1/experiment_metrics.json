@@ -1,0 +1,79 @@
+{
+  "status": "COMPLETED_UNLABELLED_VISUAL_RETRIEVAL_ENGINEERING_EXPERIMENT",
+  "row_count": 20000,
+  "successfully_decoded_and_embedded": 20000,
+  "failed_images": 0,
+  "unique_successful_image_ids": 20000,
+  "feature_extraction_seconds": 142.76671439999882,
+  "model_initialization_seconds": 5.149249599999166,
+  "average_feature_extraction_seconds_per_success": 0.007138335719999941,
+  "images_per_second": 140.0886760198508,
+  "embedding_storage_bytes": 46080000,
+  "index_construction_seconds": 0.06490459999986342,
+  "faiss_index_vectors": 20000,
+  "faiss_index_dimension": 576,
+  "faiss_serialized_bytes": 46080045,
+  "query_count": 20000,
+  "query_total_seconds": 108.94576669999879,
+  "average_query_latency_ms": 5.398112844992193,
+  "median_query_latency_ms": 5.379199999879347,
+  "p95_query_latency_ms": 5.643799999234034,
+  "queries_per_second": 183.57757814558775,
+  "latency_method": "Each query was timed individually with perf_counter around one IndexFlatIP.search call; includes Python call overhead, excludes index build.",
+  "self_results_returned_before_filter": 20000,
+  "self_results_returned_after_filter": 0,
+  "sample_query_count": 20,
+  "sample_top5_rows": 100,
+  "most_repeated_sample_neighbor_ids": [
+    [
+      "6abbc356",
+      2
+    ],
+    [
+      "2799b135",
+      1
+    ],
+    [
+      "6a5660b1",
+      1
+    ],
+    [
+      "4cabadcd",
+      1
+    ],
+    [
+      "274a2e55",
+      1
+    ],
+    [
+      "3c8e517b",
+      1
+    ],
+    [
+      "9b7bee2d",
+      1
+    ],
+    [
+      "3c9186d5",
+      1
+    ],
+    [
+      "4caba46f",
+      1
+    ],
+    [
+      "2776b6ce",
+      1
+    ]
+  ],
+  "peak_process_rss_bytes_sampled_after_batches": 685441024,
+  "experiment_workspace_bytes": 95345121,
+  "classification_or_retrieval_accuracy_evaluated": false,
+  "accuracy_reason": "No verified product identity/relevance labels are available; nearest-neighbor similarity is not ground truth.",
+  "limitations": [
+    "The shard image IDs did not join to local ABO listing image references; no product identity evaluation is possible.",
+    "Top-5 nearest neighbors are visual similarity results only and do not imply the same physical or catalogue product.",
+    "Contact sheet and recurring neighbor IDs require human visual review.",
+    "Timing is hardware- and load-dependent; measured on this CPU-only Windows environment."
+  ]
+}

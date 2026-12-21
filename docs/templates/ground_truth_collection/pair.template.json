@@ -1,0 +1,17 @@
+{
+  "record_type": "pair",
+  "schema_version": "findback-ground-truth-v1",
+  "dataset_version": "REPLACE_WITH_SAME_DATASET_VERSION",
+  "pair_id": "REPLACE_WITH_OPAQUE_UNIQUE_PAIR_ID",
+  "query_report_id": "REPLACE_WITH_EXISTING_LOST_REPORT_ID",
+  "candidate_report_id": "REPLACE_WITH_EXISTING_FOUND_REPORT_ID",
+  "label": "REPLACE_WITH_INTEGER_0_OR_1",
+  "label_type": "REPLACE_WITH_positive_hard_negative_OR_ordinary_negative",
+  "label_provenance": {
+    "method": "REPLACE_WITH_IDENTITY_VERIFICATION_METHOD",
+    "reviewer_ref": "REPLACE_WITH_PSEUDONYMOUS_REVIEWER_REFERENCE",
+    "reviewed_at": "REPLACE_WITH_ISO8601_TIMESTAMP"
+  },
+  "complete_candidate_set": "REPLACE_WITH_BOOLEAN_ONLY_IF_ALL_CANDIDATES_ARE_LABELED",
+  "production_eligible": "REPLACE_WITH_BOOLEAN_IF_VERIFIED_OR_REMOVE_FIELD"
+}

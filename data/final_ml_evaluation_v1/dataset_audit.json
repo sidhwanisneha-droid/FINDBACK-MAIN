@@ -1,0 +1,92 @@
+{
+  "larger_genuine_labelled_benchmark_obtained": false,
+  "real_world_v1": {
+    "genuine_photographs": 0,
+    "registered_objects": 0,
+    "records_jsonl_bytes": 0,
+    "evaluation_ready": false
+  },
+  "pilot_v1": {
+    "records_jsonl_bytes": 0,
+    "record_count": 0,
+    "contains_only_collection_templates": true
+  },
+  "synthetic_v1": {
+    "validation": {
+      "valid": true,
+      "ready_for_evaluation": true,
+      "errors": [],
+      "warnings": [],
+      "limitations": [],
+      "counts": {
+        "reports": 40,
+        "pairs": 214,
+        "objects": 20,
+        "images": 100,
+        "split_object_counts": {
+          "train": 14,
+          "validation": 3,
+          "test": 3
+        },
+        "split_pair_label_counts": {
+          "train": {
+            "1": 14,
+            "0": 182
+          },
+          "validation": {
+            "1": 3,
+            "0": 6
+          },
+          "test": {
+            "1": 3,
+            "0": 6
+          }
+        }
+      }
+    },
+    "objects_by_split": {
+      "train": 14,
+      "validation": 3,
+      "test": 3
+    },
+    "reports_by_split": {
+      "train": 28,
+      "validation": 6,
+      "test": 6
+    },
+    "images_by_split": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "label_provenance": "procedural generator physical_object_id; not human labels"
+  },
+  "abo_v1": {
+    "validation": "existing evaluator validate_abo_records passed",
+    "identity_key": [
+      "item_id",
+      "domain_name"
+    ],
+    "identities": 20,
+    "images": 40,
+    "complete_query_candidate_pairs": 400,
+    "candidate_pool_mean": 20.0
+  },
+  "abo_20k_shard": {
+    "rows": 20000,
+    "unique_image_ids": 20000,
+    "joined_local_listing_image_ids": 0,
+    "joined_verified_product_identities": 0,
+    "local_full_image_mapping_present": false,
+    "source_audit": "docs/abo_inspection/ABO_PARQUET_SHARD_00000_AUDIT.md"
+  },
+  "identity_leakage": {
+    "synthetic_object_grouped_validator_valid": true,
+    "split_assignment_hash_verified_by_existing_validator": true,
+    "object_counts": {
+      "train": 14,
+      "validation": 3,
+      "test": 3
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "record_type": "report",
+  "schema_version": "findback-ground-truth-v1",
+  "dataset_version": "REPLACE_WITH_ONE_VERSION_USED_BY_ALL_RECORDS",
+  "report_id": "REPLACE_WITH_OPAQUE_UNIQUE_REPORT_ID",
+  "physical_object_id": "REPLACE_WITH_OPAQUE_VERIFIED_OBJECT_ID",
+  "role": "REPLACE_WITH_lost_OR_found",
+  "category": "REPLACE_WITH_CATEGORY_OR_NULL",
+  "title": "REPLACE_WITH_INDEPENDENT_REPORT_TITLE",
+  "description": "REPLACE_WITH_INDEPENDENT_REPORT_DESCRIPTION",
+  "report_datetime": "REPLACE_WITH_ISO8601_DATETIME_OR_REMOVE_FIELD",
+  "campus_location": "REPLACE_WITH_COARSE_LOCATION_OR_REMOVE_FIELD",
+  "location_metadata": {
+    "campus_location": "REPLACE_WITH_COARSE_LOCATION"
+  },
+  "images": [
+    {
+      "image_id": "REPLACE_WITH_GLOBALLY_UNIQUE_OPAQUE_IMAGE_ID",
+      "path": "images/REPLACE_WITH_OPAQUE_OBJECT_ID/REPLACE_WITH_IMAGE_ID.jpg",
+      "capture_metadata": {
+        "source": "REPLACE_WITH_NON_IDENTIFYING_CONSENTED_IMAGE_SOURCE",
+        "captured_at": "REPLACE_WITH_ISO8601_TIMESTAMP",
+        "angle": "REPLACE_WITH_COARSE_VIEW_DESCRIPTION",
+        "lighting": "REPLACE_WITH_COARSE_LIGHTING_DESCRIPTION",
+        "background": "REPLACE_WITH_NON_IDENTIFYING_BACKGROUND_DESCRIPTION"
+      }
+    }
+  ],
+  "collection_provenance": {
+    "source": "REPLACE_WITH_NON_IDENTIFYING_CONSENTED_SOURCE",
+    "collected_at": "REPLACE_WITH_ISO8601_TIMESTAMP"
+  }
+}

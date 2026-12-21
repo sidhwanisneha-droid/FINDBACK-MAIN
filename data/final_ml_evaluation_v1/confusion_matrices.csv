@@ -1,0 +1,7 @@
+﻿dataset,protocol,split,method,threshold,labelled_pairs,tn,fp,fn,tp
+synthetic_v1,synthetic_identity_labels,test,image,0.73,9,4,2,0,3
+synthetic_v1,synthetic_identity_labels,test,text,0.73,9,6,0,3,0
+synthetic_v1,synthetic_identity_labels,test,hybrid,0.73,9,6,0,0,3
+abo_v1,catalogue_identity_exploratory,all_20_queries_not_held_out,image,0.7,400,350,30,12,8
+abo_v1,catalogue_identity_exploratory,all_20_queries_not_held_out,text,0.7,400,380,0,20,0
+abo_v1,catalogue_identity_exploratory,all_20_queries_not_held_out,hybrid,0.7,400,375,5,17,3

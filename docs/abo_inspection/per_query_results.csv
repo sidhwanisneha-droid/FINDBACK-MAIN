@@ -1,0 +1,2 @@
+status,reason
+NOT_RUN,"Scaled benchmark was not constructed because HTTP HEAD failed during DNS resolution."

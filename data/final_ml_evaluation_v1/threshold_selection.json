@@ -1,0 +1,33 @@
+{
+  "artifact_version": "findback-validation-threshold-v1",
+  "source_split": "validation",
+  "dataset_version": "findback-synthetic-v1-seed-2026",
+  "split_seed": 2026,
+  "selection_objective": "maximum micro F1; ties use precision then higher threshold",
+  "selected_threshold": 0.73,
+  "validation_metrics": {
+    "threshold": 0.73,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+  },
+  "validation_pair_count": 9,
+  "threshold_grid_step": 0.01,
+  "configuration": {
+    "text_scorer_version": "findback-hash-tfidf-v1",
+    "image_embedding_model": "torchvision:mobilenet_v3_small:IMAGENET1K_V1:pil-rgb:resize224x224-bilinear-antialias:imagenet-mean-std:v1",
+    "image_weight": 0.7,
+    "text_weight": 0.3,
+    "context_weight": 0.1,
+    "category_weight": 0.05,
+    "image_candidate_limit": 100,
+    "text_candidate_limit": 100,
+    "retrieval_union_version": "production-candidate-union-v1"
+  },
+  "validation_labels_sha256": "25454c7f343b5444e8505b2ce9d3ce75575d8e187c5f91e8421a626e77171bd0",
+  "selected_at_utc": "2026-12-21T17:33:22.461281+00:00",
+  "runtime_defaults_modified": false
+}

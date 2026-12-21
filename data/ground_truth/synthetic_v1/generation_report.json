@@ -1,0 +1,33 @@
+{
+  "dataset_kind": "procedural_synthetic_only",
+  "early_stop_bytes": 94371840,
+  "hard_max_bytes": 1073741824,
+  "identity_count": 20,
+  "image_count": 100,
+  "image_split_counts": {
+    "test": 15,
+    "train": 70,
+    "validation": 15
+  },
+  "image_validation_errors": 0,
+  "image_validation_warnings": 0,
+  "object_split_counts": {
+    "test": 3,
+    "train": 14,
+    "validation": 3
+  },
+  "pair_count": 214,
+  "preferred_target_bytes": 104857600,
+  "preflight_disk_check": {
+    "available_bytes": 91897540608,
+    "estimated_upper_bound_bytes": 60817408,
+    "required_free_bytes": 77594624,
+    "reserve_bytes": 16777216
+  },
+  "real_world_performance_claim": false,
+  "records_validation_errors": 0,
+  "records_validation_valid": true,
+  "report_count": 40,
+  "synthetic_data": true,
+  "workspace_size_bytes": 950657
+}

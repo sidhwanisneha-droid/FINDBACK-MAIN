@@ -1,0 +1,1011 @@
+{
+  "dataset_kind": "procedural_synthetic_only",
+  "dataset_version": "findback-synthetic-v1-seed-2026",
+  "evaluation_ready": true,
+  "excluded_cross_split_pair_count": 186,
+  "excluded_cross_split_pair_ids": [
+    "SYN_PAIR_SYN_LOST_BAG_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_BAG_001_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_BAG_001_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_BAG_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_BAG_001_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_BAG_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_BAG_002_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_BAG_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_BAG_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_BAG_002_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_BAG_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_BAG_002_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_BOTTLE_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_BOTTLE_001_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_BOTTLE_001_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_BOTTLE_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_BOTTLE_001_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_BOTTLE_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_BOTTLE_002_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_BOTTLE_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_BOTTLE_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_BOTTLE_002_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_BOTTLE_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_BOTTLE_002_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_WALLET_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_WALLET_001_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_WALLET_001_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_WALLET_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_WALLET_001_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_WALLET_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_BAG_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_BAG_002",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_BOTTLE_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_BOTTLE_002",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_WALLET_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_LAPTOP_002",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_BOOK_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_HANDBAG_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_HANDBAG_002",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_SUITCASE_002",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_HEADPHONES_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_HEADPHONES_002",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_LUNCHBOX_001",
+    "SYN_PAIR_SYN_LOST_WALLET_002_SYN_FOUND_LUNCHBOX_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_BAG_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_BAG_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_BOTTLE_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_BOTTLE_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_WALLET_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_LAPTOP_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_BOOK_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_HANDBAG_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_HANDBAG_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_SUITCASE_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_HEADPHONES_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_HEADPHONES_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_LUNCHBOX_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_001_SYN_FOUND_LUNCHBOX_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_002_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_LAPTOP_002_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_LAPTOP_002_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_BOOK_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_BOOK_001_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_BOOK_001_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_BOOK_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_BOOK_001_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_BOOK_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_BAG_001",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_BAG_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_BOTTLE_001",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_BOTTLE_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_WALLET_001",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_LAPTOP_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_BOOK_001",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_HANDBAG_001",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_HANDBAG_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_SUITCASE_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_HEADPHONES_001",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_HEADPHONES_002",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_LUNCHBOX_001",
+    "SYN_PAIR_SYN_LOST_BOOK_002_SYN_FOUND_LUNCHBOX_002",
+    "SYN_PAIR_SYN_LOST_HANDBAG_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_HANDBAG_001_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_HANDBAG_001_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_HANDBAG_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_HANDBAG_001_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_HANDBAG_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_HANDBAG_002_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_HANDBAG_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_HANDBAG_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_HANDBAG_002_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_HANDBAG_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_HANDBAG_002_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_BAG_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_BAG_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_BOTTLE_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_BOTTLE_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_WALLET_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_LAPTOP_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_BOOK_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_HANDBAG_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_HANDBAG_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_SUITCASE_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_HEADPHONES_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_HEADPHONES_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_LUNCHBOX_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_001_SYN_FOUND_LUNCHBOX_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_002_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_SUITCASE_002_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_SUITCASE_002_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_BAG_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_BAG_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_BOTTLE_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_BOTTLE_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_WALLET_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_LAPTOP_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_BOOK_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_HANDBAG_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_HANDBAG_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_SUITCASE_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_HEADPHONES_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_HEADPHONES_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_LUNCHBOX_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_001_SYN_FOUND_LUNCHBOX_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_BAG_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_BAG_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_BOTTLE_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_BOTTLE_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_WALLET_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_LAPTOP_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_BOOK_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_HANDBAG_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_HANDBAG_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_SUITCASE_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_HEADPHONES_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_HEADPHONES_002",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_LUNCHBOX_001",
+    "SYN_PAIR_SYN_LOST_UMBRELLA_002_SYN_FOUND_LUNCHBOX_002",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_001_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_001_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_001_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_002_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_002_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_HEADPHONES_002_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_001_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_001_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_001_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_001_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_001_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_001_SYN_FOUND_UMBRELLA_002",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_002_SYN_FOUND_WALLET_002",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_002_SYN_FOUND_LAPTOP_001",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_002_SYN_FOUND_BOOK_002",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_002_SYN_FOUND_SUITCASE_001",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_002_SYN_FOUND_UMBRELLA_001",
+    "SYN_PAIR_SYN_LOST_LUNCHBOX_002_SYN_FOUND_UMBRELLA_002"
+  ],
+  "fractions": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  },
+  "generation": {
+    "generation_seed": 2026,
+    "generator": "FindBack procedural Pillow generator v1",
+    "image_count": 100,
+    "image_dimensions": [
+      224,
+      224
+    ],
+    "image_format": "JPEG",
+    "image_metadata_fields": [
+      "image_id",
+      "image_path",
+      "physical_object_id",
+      "category",
+      "image_source",
+      "variation_type",
+      "split",
+      "generation_seed"
+    ],
+    "images_per_identity": 5,
+    "jpeg_quality": 78,
+    "labels_source": "known synthetic generator identity; not human annotations",
+    "object_identity_count": 20,
+    "variation_types": [
+      "neutral_background_centered",
+      "warm_light_rotated_view",
+      "cool_light_perspective_warp",
+      "textured_background_scale_shift",
+      "soft_blur_low_noise_scene"
+    ]
+  },
+  "genuine_photographs": false,
+  "image_split_counts": {
+    "test": 15,
+    "train": 70,
+    "validation": 15
+  },
+  "image_validation": {
+    "errors": [],
+    "image_references": 100,
+    "images_decoded": 100,
+    "inspected_images": [
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_001_01",
+        "report_id": "SYN_LOST_BAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_001_02",
+        "report_id": "SYN_LOST_BAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_001_03",
+        "report_id": "SYN_FOUND_BAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_001_04",
+        "report_id": "SYN_FOUND_BAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_001_05",
+        "report_id": "SYN_FOUND_BAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_002_01",
+        "report_id": "SYN_LOST_BAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_002_02",
+        "report_id": "SYN_LOST_BAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_002_03",
+        "report_id": "SYN_FOUND_BAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_002_04",
+        "report_id": "SYN_FOUND_BAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BAG_002_05",
+        "report_id": "SYN_FOUND_BAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_001_01",
+        "report_id": "SYN_LOST_BOTTLE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_001_02",
+        "report_id": "SYN_LOST_BOTTLE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_001_03",
+        "report_id": "SYN_FOUND_BOTTLE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_001_04",
+        "report_id": "SYN_FOUND_BOTTLE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_001_05",
+        "report_id": "SYN_FOUND_BOTTLE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_002_01",
+        "report_id": "SYN_LOST_BOTTLE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_002_02",
+        "report_id": "SYN_LOST_BOTTLE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_002_03",
+        "report_id": "SYN_FOUND_BOTTLE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_002_04",
+        "report_id": "SYN_FOUND_BOTTLE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOTTLE_002_05",
+        "report_id": "SYN_FOUND_BOTTLE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_001_01",
+        "report_id": "SYN_LOST_WALLET_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_001_02",
+        "report_id": "SYN_LOST_WALLET_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_001_03",
+        "report_id": "SYN_FOUND_WALLET_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_001_04",
+        "report_id": "SYN_FOUND_WALLET_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_001_05",
+        "report_id": "SYN_FOUND_WALLET_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_002_01",
+        "report_id": "SYN_LOST_WALLET_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_002_02",
+        "report_id": "SYN_LOST_WALLET_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_002_03",
+        "report_id": "SYN_FOUND_WALLET_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_002_04",
+        "report_id": "SYN_FOUND_WALLET_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_WALLET_002_05",
+        "report_id": "SYN_FOUND_WALLET_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_001_01",
+        "report_id": "SYN_LOST_LAPTOP_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_001_02",
+        "report_id": "SYN_LOST_LAPTOP_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_001_03",
+        "report_id": "SYN_FOUND_LAPTOP_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_001_04",
+        "report_id": "SYN_FOUND_LAPTOP_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_001_05",
+        "report_id": "SYN_FOUND_LAPTOP_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_002_01",
+        "report_id": "SYN_LOST_LAPTOP_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_002_02",
+        "report_id": "SYN_LOST_LAPTOP_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_002_03",
+        "report_id": "SYN_FOUND_LAPTOP_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_002_04",
+        "report_id": "SYN_FOUND_LAPTOP_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LAPTOP_002_05",
+        "report_id": "SYN_FOUND_LAPTOP_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_001_01",
+        "report_id": "SYN_LOST_BOOK_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_001_02",
+        "report_id": "SYN_LOST_BOOK_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_001_03",
+        "report_id": "SYN_FOUND_BOOK_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_001_04",
+        "report_id": "SYN_FOUND_BOOK_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_001_05",
+        "report_id": "SYN_FOUND_BOOK_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_002_01",
+        "report_id": "SYN_LOST_BOOK_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_002_02",
+        "report_id": "SYN_LOST_BOOK_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_002_03",
+        "report_id": "SYN_FOUND_BOOK_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_002_04",
+        "report_id": "SYN_FOUND_BOOK_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_BOOK_002_05",
+        "report_id": "SYN_FOUND_BOOK_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_001_01",
+        "report_id": "SYN_LOST_HANDBAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_001_02",
+        "report_id": "SYN_LOST_HANDBAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_001_03",
+        "report_id": "SYN_FOUND_HANDBAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_001_04",
+        "report_id": "SYN_FOUND_HANDBAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_001_05",
+        "report_id": "SYN_FOUND_HANDBAG_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_002_01",
+        "report_id": "SYN_LOST_HANDBAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_002_02",
+        "report_id": "SYN_LOST_HANDBAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_002_03",
+        "report_id": "SYN_FOUND_HANDBAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_002_04",
+        "report_id": "SYN_FOUND_HANDBAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HANDBAG_002_05",
+        "report_id": "SYN_FOUND_HANDBAG_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_001_01",
+        "report_id": "SYN_LOST_SUITCASE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_001_02",
+        "report_id": "SYN_LOST_SUITCASE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_001_03",
+        "report_id": "SYN_FOUND_SUITCASE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_001_04",
+        "report_id": "SYN_FOUND_SUITCASE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_001_05",
+        "report_id": "SYN_FOUND_SUITCASE_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_002_01",
+        "report_id": "SYN_LOST_SUITCASE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_002_02",
+        "report_id": "SYN_LOST_SUITCASE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_002_03",
+        "report_id": "SYN_FOUND_SUITCASE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_002_04",
+        "report_id": "SYN_FOUND_SUITCASE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_SUITCASE_002_05",
+        "report_id": "SYN_FOUND_SUITCASE_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_001_01",
+        "report_id": "SYN_LOST_UMBRELLA_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_001_02",
+        "report_id": "SYN_LOST_UMBRELLA_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_001_03",
+        "report_id": "SYN_FOUND_UMBRELLA_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_001_04",
+        "report_id": "SYN_FOUND_UMBRELLA_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_001_05",
+        "report_id": "SYN_FOUND_UMBRELLA_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_002_01",
+        "report_id": "SYN_LOST_UMBRELLA_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_002_02",
+        "report_id": "SYN_LOST_UMBRELLA_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_002_03",
+        "report_id": "SYN_FOUND_UMBRELLA_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_002_04",
+        "report_id": "SYN_FOUND_UMBRELLA_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_UMBRELLA_002_05",
+        "report_id": "SYN_FOUND_UMBRELLA_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_001_01",
+        "report_id": "SYN_LOST_HEADPHONES_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_001_02",
+        "report_id": "SYN_LOST_HEADPHONES_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_001_03",
+        "report_id": "SYN_FOUND_HEADPHONES_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_001_04",
+        "report_id": "SYN_FOUND_HEADPHONES_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_001_05",
+        "report_id": "SYN_FOUND_HEADPHONES_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_002_01",
+        "report_id": "SYN_LOST_HEADPHONES_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_002_02",
+        "report_id": "SYN_LOST_HEADPHONES_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_002_03",
+        "report_id": "SYN_FOUND_HEADPHONES_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_002_04",
+        "report_id": "SYN_FOUND_HEADPHONES_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_HEADPHONES_002_05",
+        "report_id": "SYN_FOUND_HEADPHONES_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_001_01",
+        "report_id": "SYN_LOST_LUNCHBOX_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_001_02",
+        "report_id": "SYN_LOST_LUNCHBOX_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_001_03",
+        "report_id": "SYN_FOUND_LUNCHBOX_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_001_04",
+        "report_id": "SYN_FOUND_LUNCHBOX_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_001_05",
+        "report_id": "SYN_FOUND_LUNCHBOX_001",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_002_01",
+        "report_id": "SYN_LOST_LUNCHBOX_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_002_02",
+        "report_id": "SYN_LOST_LUNCHBOX_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_002_03",
+        "report_id": "SYN_FOUND_LUNCHBOX_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_002_04",
+        "report_id": "SYN_FOUND_LUNCHBOX_002",
+        "width": 224
+      },
+      {
+        "format": "JPEG",
+        "height": 224,
+        "image_id": "SYN_IMG_LUNCHBOX_002_05",
+        "report_id": "SYN_FOUND_LUNCHBOX_002",
+        "width": 224
+      }
+    ],
+    "semantic_quality_assessed": false,
+    "source_files_modified": false,
+    "status": "checked",
+    "supported_extensions": [
+      ".bmp",
+      ".jpeg",
+      ".jpg",
+      ".png",
+      ".tif",
+      ".tiff",
+      ".webp"
+    ],
+    "visual_near_duplicates_assessed": false,
+    "warnings": []
+  },
+  "limitations": [],
+  "object_assignment_sha256": "9cf0ea130d5537d22f307a9a91993c84026103657ab3a0616cdc29dc1b9f62af",
+  "object_counts": {
+    "test": 3,
+    "train": 14,
+    "validation": 3
+  },
+  "production_model_or_weights_downloaded": false,
+  "schema_version": "findback-ground-truth-v1",
+  "split_seed": 2026,
+  "storage": {
+    "early_stop_bytes": 94371840,
+    "hard_max_bytes": 1073741824,
+    "preferred_target_bytes": 104857600,
+    "preflight": {
+      "available_bytes": 91897540608,
+      "estimated_upper_bound_bytes": 60817408,
+      "required_free_bytes": 77594624,
+      "reserve_bytes": 16777216
+    }
+  },
+  "synthetic_data": true,
+  "validation": {
+    "counts": {
+      "images": 100,
+      "objects": 20,
+      "pairs": 214,
+      "reports": 40,
+      "split_object_counts": {
+        "test": 3,
+        "train": 14,
+        "validation": 3
+      },
+      "split_pair_label_counts": {
+        "test": {
+          "0": 6,
+          "1": 3
+        },
+        "train": {
+          "0": 182,
+          "1": 14
+        },
+        "validation": {
+          "0": 6,
+          "1": 3
+        }
+      }
+    },
+    "errors": [],
+    "limitations": [],
+    "ready_for_evaluation": true,
+    "valid": true,
+    "warnings": []
+  }
+}

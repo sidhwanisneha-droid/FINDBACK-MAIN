@@ -1,0 +1,20 @@
+{
+  "split_seed": 17,
+  "query_gallery_assignment": "sort identities by (item_id, domain_name); query image index=(seed+zero_based_ordinal)%2; other image is the single gallery representative",
+  "threshold": 0.7,
+  "threshold_selection_performed": false,
+  "image_weight": 0.7,
+  "text_weight": 0.3,
+  "context_weight": 0.1,
+  "category_weight": 0.05,
+  "text_scorer_version": "findback-hash-tfidf-v1",
+  "image_embedding_model": "torchvision:mobilenet_v3_small:IMAGENET1K_V1:pil-rgb:resize224x224-bilinear-antialias:imagenet-mean-std:v1",
+  "embedding_dimension": 576,
+  "text_protocol": "Query text uses item_name and color. Gallery text uses product_type, brand, material, item_keywords, and product_description where present. Fields come from one catalogue listing, not independent user-authored descriptions.",
+  "location_and_dates": "not present; production contextual components are zero",
+  "candidate_tie_break": "score descending, JSON identity key ascending",
+  "production_retrieval_limits": {
+    "image": 100,
+    "text": 100
+  }
+}

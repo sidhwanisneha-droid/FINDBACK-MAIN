@@ -1,0 +1,43 @@
+{
+  "dataset_id": "abo_v1",
+  "dataset_source": "Amazon Berkeley Objects (ABO)",
+  "dataset_kind": "commercial product catalog images and metadata",
+  "source_listing_metadata": "locally extracted ABO listings metadata (not included in this repository)",
+  "source_image_mapping_key": "images/metadata/images.csv.gz",
+  "source_image_mapping_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/metadata/images.csv.gz",
+  "mapping_head": {
+    "http_status": 200,
+    "content_length_bytes": 6430535,
+    "content_type": "text/csv",
+    "accept_ranges": "bytes",
+    "publicly_accessible": true
+  },
+  "mapping_columns": [
+    "image_id",
+    "height",
+    "width",
+    "path"
+  ],
+  "image_object_prefix": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/",
+  "identity_key": [
+    "item_id",
+    "domain_name"
+  ],
+  "product_identity_count": 20,
+  "downloaded_image_count": 40,
+  "images_per_identity": {
+    "2": 20
+  },
+  "downloaded_image_bytes": 371180,
+  "maximum_workspace_bytes": 104857600,
+  "duplicate_image_id_count": 0,
+  "duplicate_content_hash_count": 0,
+  "unresolved_selected_image_references": 0,
+  "image_decode_failures": 0,
+  "ground_truth_labels_created": false,
+  "ml_evaluation_performed": false,
+  "real_world_findback_data": false,
+  "catalogue_images_are_physical_instance_views": false,
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0); see LICENSE-CC-BY-4.0.txt",
+  "attribution": "Amazon.com; Amazon Berkeley Objects dataset authors as listed in README.md and ATTRIBUTION.md"
+}

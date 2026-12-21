@@ -1,0 +1,22 @@
+# Versions already present in the verified local runtime; this file does not
+# trigger installation or upgrades. Keep the CPU PyTorch build as provisioned.
+fastapi==0.163.1
+uvicorn==0.54.0
+SQLAlchemy==2.1.10
+pydantic==2.14.3
+python-multipart==0.0.34
+Pillow==12.3.0
+numpy==2.2.6
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+faiss-cpu==1.16.0
+PyJWT==2.15.1
+passlib==1.9.6
+bcrypt==5.1.0
+email-validator==2.4.0
+python-dotenv==1.2.4
+
+# MySQL is optional. Install a compatible PyMySQL driver separately when the
+# deployment chooses mysql+pymysql; the local SQLite runtime needs no driver.

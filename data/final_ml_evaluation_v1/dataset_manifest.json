@@ -1,0 +1,42 @@
+{
+  "evaluation_dataset_manifest_version": "findback-final-ml-evaluation-v1",
+  "datasets": {
+    "synthetic_v1": {
+      "dataset_version": "findback-synthetic-v1-seed-2026",
+      "schema_version": "findback-ground-truth-v1",
+      "split_seed": 2026,
+      "fractions": {
+        "test": 0.15,
+        "train": 0.7,
+        "validation": 0.15
+      },
+      "object_assignment_sha256": "9cf0ea130d5537d22f307a9a91993c84026103657ab3a0616cdc29dc1b9f62af",
+      "objects": 20,
+      "reports": 40,
+      "images": 100,
+      "records_sha256": "365dfb080e18bdbed83979a13cc10313a774ac5d9cdf8d7631ed901376b1079b",
+      "label_provenance": "synthetic generator; not genuine user data"
+    },
+    "abo_v1": {
+      "dataset_id": "abo_v1",
+      "identity_key": [
+        "item_id",
+        "domain_name"
+      ],
+      "identities": 20,
+      "images": 40,
+      "records_sha256": "1fbfbf1ab8868a24fad46c5b980b88f96baa802b45a0e65d9b545837162737e4",
+      "evaluation_source": "data\\external_benchmarks\\abo_v1\\evaluation\\metrics.json",
+      "dataset_source": "Amazon Berkeley Objects (ABO)",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0); see LICENSE-CC-BY-4.0.txt",
+      "attribution": "Amazon.com; Amazon Berkeley Objects dataset authors as listed in README.md and ATTRIBUTION.md",
+      "catalogue_images_are_physical_instance_views": false
+    },
+    "abo_visual_retrieval_v1": {
+      "rows_embedded": 20000,
+      "accuracy_labels": 0,
+      "metrics_role": "unlabelled engineering only",
+      "metrics_source": "data\\experiments\\abo_visual_retrieval_v1\\experiment_metrics.json"
+    }
+  }
+}
